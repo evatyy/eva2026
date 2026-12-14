@@ -68,7 +68,8 @@ h1 em { font-style: normal; color: var(--lime); }
 .sound-wave { position: absolute; border: 1px solid #d1df8d2b; border-radius: 50%; width: 64%; aspect-ratio: 1; animation: wave 5s ease-out infinite; opacity: 0; }
 .wave-2 { animation-delay: 1.6s; }.wave-3 { animation-delay: 3.2s; }
 @keyframes wave { 0% { transform: scale(.82); opacity: 0; } 25% { opacity: .4; } 100% { transform: scale(1.16); opacity: 0; } }
-.visual:hover .bowl-wrap { transform: translate(4px, -7px) scale(1.045) rotate(2deg); }
+.visual:hover .bowl-wrap { animation: bowl-bounce-rotate .72s ease-in-out infinite alternate; }
+@keyframes bowl-bounce-rotate { from { transform: translate(0, 0) rotate(-3deg) scale(1); } to { transform: translate(2px, -16px) rotate(8deg) scale(1.04); } }
 .visual:hover .sun-card { transform: translate(-7px, -5px) rotate(-4deg); box-shadow: 0 35px 80px #101d1688; }
 .reveal { animation: arrive .75s cubic-bezier(.2,.7,.2,1) both; }
 .copy .reveal:nth-child(1) { animation-delay: .12s; }.copy .reveal:nth-child(2) { animation-delay: .28s; }.copy .reveal:nth-child(3) { animation-delay: .43s; }.copy .reveal:nth-child(4) { animation-delay: .58s; }.copy .reveal:nth-child(5) { animation-delay: .73s; }.copy .reveal:nth-child(6) { animation-delay: .88s; }.copy .reveal:nth-child(7) { animation-delay: 1.03s; }.copy .reveal:nth-child(8) { animation-delay: 1.18s; }
@@ -79,3 +80,4 @@ h1 em { font-style: normal; color: var(--lime); }
   .page-shell { padding: 24px 7% 18px; }.topbar .edition { display: none; }.product { grid-template-columns: 1fr; padding: 54px 0 24px; gap: 0; }.copy { padding: 0; }.eyebrow { margin-bottom: 18px; }h1 { font-size: 74px; }.intro { font-size: 17px; }.description { font-size: 11px; }.visual { grid-row: 1; height: 92vw; min-height: 340px; max-height: 480px; margin-bottom: 20px; }.sun-card { width: 54vw; max-width: 320px; left: 5%; top: 13%; }.bowl-wrap { width: 68vw; max-width: 400px; height: 64vw; max-height: 380px; left: 30%; top: 22%; }.orbit { width: 75vw; }.orbit-two { width: 92vw; }.serial { right: 0; top: 5%; }.art-note { bottom: 4%; left: 4%; }.bottom { font-size: 7px; gap: 12px; }.bottom span:last-child { text-align: right; }.details { justify-content: space-between; gap: 8px; font-size: 9px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *:before, *:after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+
